@@ -17,4 +17,5 @@ se escribe el código indentado cuatro espacios, o un _tab_.
     class Profesor:
 
         def saludar(self):
-            print("¡Hola Profesor!")                             
+            print("¡Hola Profesor!")
+Como buena práctica en Python las clases se nombran sin guiones bajos y poniendo en mayúscula la primera letra de cada palabra).                            
