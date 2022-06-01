@@ -3,7 +3,18 @@
 Integrantes: Daniel Flores, Tais Balcázar
 ### Clases
 Una clase puede ser considerada un plano o un objeto constructor para crear objetos.
-Para crear una clase se emplea la palabra reservada _**class**_ y posteriormente el nombre 
-que se le dará. Por ejemplo: `class Alumno: pass` 
+Para crear una clase se emplea la palabra reservada `class` y posteriormente el nombre 
+que se le dará. Por ejemplo: `class Alumno: pass`
+La palabra reservada `pass` sirve para rellenar un espacio requerido, como tal no tiene ninguna función.
+Como sabemos las clases pueden tener funciones conocidas como _métodos_. En python para indicar que un método pertenece a una clase
+se escribe el código indentado cuatro espacios, o un _tab_.
 
+    class Alumno:                                           
 
+        def saludar(self):                                      
+            print("¡Hola Alumno!")
+
+    class Profesor:
+
+        def saludar(self):
+            print("¡Hola Profesor!")                             
