@@ -54,13 +54,11 @@ class Suma:
         print("La suma de los números es = " + str(self.resultado)) 
   
     def calcular(self): 
-        self.resultado = self.uno + self.dos 
-  
-obj = Suma(30, 20) 
-  
-obj.calcular() 
-  
-obj.display() 
+        self.resultado = self.uno + self.dos
+ 
+  obj = Suma(30, 20) 
+  obj.calcular() 
+  obj.display() 
 
 
 ## Bibliografía
