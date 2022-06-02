@@ -1,5 +1,4 @@
-# Clases, Constructores y Objetos en Python
-### Consulta Primer Bimestre
+# Consulta Primer Bimestre
 Integrantes: Daniel Flores, Tais Balcázar
 ### Clases
 Una clase puede ser considerada un plano o un objeto constructor para crear objetos.
