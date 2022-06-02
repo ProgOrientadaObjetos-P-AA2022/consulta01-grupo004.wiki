@@ -19,4 +19,11 @@ se escribe el código indentado cuatro espacios, o un "_Tab_".
         def saludar(self):
             print("¡Hola Profesor!")
 Como buena práctica en Python las clases se nombran sin guiones bajos y poniendo en mayúscula la primera letra de cada palabra).
-### Constructores                             
+### Constructores
+
+## Bibliografía
+https://recursospython.com/guias-y-manuales/clases-y-orientacion-a-objetos/           
+https://www.w3schools.com/python/python_classes.asp       
+https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505     
+https://tutorial.recursospython.com/clases/
+https://www.ecured.cu/Clase_(Programaci%C3%B3n)
