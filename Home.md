@@ -43,7 +43,11 @@ class Suma:
     num_uno = 0
     num_dos= 0
     resultado = 0
-                                                
+      class Profesor:
+
+        def saludar(self):
+            print("¡Hola Profesor!")
+                                          
         def __init__(self, u, d): 
         self.uno = u 
         self.dos = d 
@@ -62,10 +66,7 @@ class Suma:
 
       obj.display()
 
-    class Profesor:
 
-        def saludar(self):
-            print("¡Hola Profesor!")
 
 
  
