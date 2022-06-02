@@ -39,14 +39,11 @@ Creamos un constructor no parametrizado para la clase Persona y creamos un objet
 
 En Python no podemos definir varios constructores para una sola clase, lo que podemos hacer es utilizar un constructor de parámetros predeterminado, el cual asigna automáticamente un valor a sus atributos de clase si no se pasa ningún parámetro al crear el objeto de clase. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica algún valor durante la creación del objeto.
 
-class Suma: 
-    num_uno = 0
-    num_dos= 0
-    resultado = 0
-      class Profesor:
 
-        def saludar(self):
-            print("¡Hola Profesor!")
+      class Suma: 
+        num_uno = 0
+        num_dos= 0
+        resultado = 0
                                           
         def __init__(self, u, d): 
         self.uno = u 
