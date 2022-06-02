@@ -22,9 +22,20 @@ Como buena práctica en Python las clases se nombran sin guiones bajos y poniend
 ### Constructores
 En Programación Orientada a Objetos (POO), un constructor es una subrutina cuya misión es inicializar un objeto de una clase. En el constructor se asignan los valores iniciales del nuevo objeto.
 El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. 
+
 _Ejemplo de constructor no parametrizado en Python._
 
+    class Persona:                                           
 
+        def _init_(self):                                      
+            print("Función del constructor")
+
+    if __name__ == "__main__"  
+            p1 = Persona()
+
+_**Explicación**_
+
+Creamos un constructor no parametrizado para la clase Persona y creamos un objeto de clase Persona en la función main. El constructor fue llamado cuando creamos el objeto con p1 = Persona().
 
 ## Bibliografía
 https://recursospython.com/guias-y-manuales/clases-y-orientacion-a-objetos/           
