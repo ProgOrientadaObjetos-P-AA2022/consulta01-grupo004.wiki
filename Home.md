@@ -21,9 +21,9 @@ se escribe el código indentado cuatro espacios, o un "_Tab_".
 Como buena práctica en Python las clases se nombran sin guiones bajos y poniendo en mayúscula la primera letra de cada palabra).
 ### Constructores
 En Programación Orientada a Objetos (POO), un constructor es una subrutina cuya misión es inicializar un objeto de una clase. En el constructor se asignan los valores iniciales del nuevo objeto.
-El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. 
+El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. El constructor predeterminado es un constructor simple que no acepta ningún argumento. Su definición tiene solo un argumento que es una referencia a la instancia que se está construyendo (Constructores En Python – Acervo Lima, 2021)
 
-_Ejemplo de constructor no parametrizado en Python._
+_Ejemplo de constructor no parametrizado o predeterminado en Python._
 
     class Persona:                                           
 
@@ -37,7 +37,9 @@ _**Explicación**_
 
 Creamos un constructor no parametrizado para la clase Persona y creamos un objeto de clase Persona en la función main. El constructor fue llamado cuando creamos el objeto con p1 = Persona().
 
-En Python no podemos definir varios constructores para una sola clase, lo que podemos hacer es utilizar un constructor de parámetros predeterminado, el cual asigna automáticamente un valor a sus atributos de clase si no se pasa ningún parámetro al crear el objeto de clase. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica algún valor durante la creación del objeto.
+En Python no podemos definir varios constructores para una sola clase, lo que podemos hacer es utilizar un constructor de parámetros predeterminado, el cual asigna automáticamente un valor a sus atributos de clase si no se pasa ningún parámetro al crear el objeto de clase. El constructor de parámetros predeterminado asigna el valor especificado al atributo de clase si se especifica algún valor durante la creación del objeto. El constructor parametrizado toma su primer argumento como una referencia a la instancia que se está construyendo conocida como self y el resto de los argumentos son proporcionados por el programador.
+
+_Ejemplo de constructor parametrizado en Python._
 
 
       class Suma: 
