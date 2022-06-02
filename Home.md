@@ -20,6 +20,11 @@ se escribe el código indentado cuatro espacios, o un "_Tab_".
             print("¡Hola Profesor!")
 Como buena práctica en Python las clases se nombran sin guiones bajos y poniendo en mayúscula la primera letra de cada palabra).
 ### Constructores
+En Programación Orientada a Objetos (POO), un constructor es una subrutina cuya misión es inicializar un objeto de una clase. En el constructor se asignan los valores iniciales del nuevo objeto.
+El constructor en Python siempre toma un parámetro, es decir, un puntero al objeto que llama. 
+_Ejemplo de constructor no parametrizado en Python._
+
+
 
 ## Bibliografía
 https://recursospython.com/guias-y-manuales/clases-y-orientacion-a-objetos/           
