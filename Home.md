@@ -79,8 +79,10 @@ Para hacer referencia a atributos se usa la sintaxis estándar de todas las refe
 La instanciación de clases usa la notación de funciones. El objeto de clase es una función sin parámetros que retorna una nueva instancia de la clase
 
 La operación de instanciación («llamar» a un objeto clase) crea un objeto vacío. Muchas clases necesitan crear objetos con instancias en un estado inicial particular. Por lo tanto una clase puede definir un método especial llamado __init__().
-def __init__(self):
+
+ def __init__(self):
     self.data = []
+
 
 ## Bibliografía
 Anónimo. (22 de 01 de 2022). Constructores en Python. Obtenido de Delftstack: https://www.delftstack.com/es/howto/python/python-multiple-constructors/#:~:text=Constructores%20en%20Python,-En%20lenguajes%20de&text=La%20funci%C3%B3n%20constructora%20se%20utiliza,()%20para%20todas%20las%20clases.
