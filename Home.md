@@ -79,9 +79,10 @@ Para hacer referencia a atributos se usa la sintaxis estándar de todas las refe
 La instanciación de clases usa la notación de funciones. El objeto de clase es una función sin parámetros que retorna una nueva instancia de la clase
 
 La operación de instanciación («llamar» a un objeto clase) crea un objeto vacío. Muchas clases necesitan crear objetos con instancias en un estado inicial particular. Por lo tanto una clase puede definir un método especial llamado __init__().
+                                   
+         def __init__(self):
+            self.data = []
 
- def __init__(self):
-    self.data = []
 
 
 ## Bibliografía
