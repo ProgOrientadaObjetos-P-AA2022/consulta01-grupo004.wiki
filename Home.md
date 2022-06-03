@@ -86,13 +86,12 @@ La operación de instanciación («llamar» a un objeto clase) crea un objeto va
 
 
 ## Bibliografía
-Anónimo. (22 de 01 de 2022). Constructores en Python. Obtenido de Delftstack: https://www.delftstack.com/es/howto/python/python-multiple-constructors/#:~:text=Constructores%20en%20Python,-En%20lenguajes%20de&text=La%20funci%C3%B3n%20constructora%20se%20utiliza,()%20para%20todas%20las%20clases.
-
+Anónimo. (22 de 01 de 2022). Constructores en Python. Obtenido de Delftstack: t.ly/NiTg
 J2LOGO. (2020). Programación orientada a objetos (POO) en Python. Obtenido de J2LOGO: t.ly/4mNc
 
 Python.org. (3 de 6 de 2022). Clases — documentación de Python - 3.10.4. Obtenido de Python.org: https://docs.python.org/es/3/tutorial/classes.html#class-definition-syntax
 
-Castellano., P. e. (https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505 de 2021). Como funcionan las clases y objetos en Python. Obtenido de Programación en Castellano.
+Castellano., P. e. (2021). Como funcionan las clases y objetos en Python. Obtenido de Programación en Castellano: https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505 de
 
 Ecured.cu. (2022). Clase (Programación) . Obtenido de Ecured.cu: https://www.ecured.cu/Clase_(Programaci%C3%B3n)
 
