@@ -90,8 +90,17 @@ Anónimo. (22 de 01 de 2022). Constructores en Python. Obtenido de Delftstack: h
 
 J2LOGO. (2020). Programación orientada a objetos (POO) en Python. Obtenido de J2LOGO: https://j2logo.com/python/tutorial/programacion-orientada-a-objetos/#:~:text=Python%20es%20un%20lenguaje%20orientado%20a%20objetos,-S%C3%AD%2C%20soy%20un&text=Cuando%20creas%20una%20variable%20y,Y%20as%C3%AD%20podr%C3%ADa%20seguir%20indefinidamente.
 
-https://recursospython.com/guias-y-manuales/clases-y-orientacion-a-objetos/           
-https://www.w3schools.com/python/python_classes.asp       
-https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505     
-https://tutorial.recursospython.com/clases/
-https://www.ecured.cu/Clase_(Programaci%C3%B3n)
+Python.org. (3 de 6 de 2022). Clases — documentación de Python - 3.10.4. Obtenido de Python.org: https://docs.python.org/es/3/tutorial/classes.html#class-definition-syntax
+
+Castellano., P. e. (https://programacion.net/articulo/como_funcionan_las_clases_y_objetos_en_python_1505 de 2021). Como funcionan las clases y objetos en Python. Obtenido de Programación en Castellano.
+
+Ecured.cu. (2022). Clase (Programación) . Obtenido de Ecured.cu: https://www.ecured.cu/Clase_(Programaci%C3%B3n)
+
+Python, R. (21 de 12 de 2017). Clases y orientación a objetos. Obtenido de Recursos Python: https://recursospython.com/guias-y-manuales/clases-y-orientacion-a-objetos/
+
+Recursospython.com. (2013). Clases - Tutorial de Python. Obtenido de Recursospython.com: https://tutorial.recursospython.com/clases/
+
+W3schools.com. (2022). Python Classes. Obtenido de W3schools.com: https://www.w3schools.com/python/python_classes.asp
+
+
+
